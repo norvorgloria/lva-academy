@@ -1,0 +1,17 @@
+# Public crawling is open to every crawler, and the sitemap is advertised below.
+#
+# Before this file existed, a request for /robots.txt fell through to the
+# catch-all route and was answered with the homepage HTML under a 200 status.
+# Crawlers treat an unparseable robots.txt as "no restrictions", so nothing was
+# being blocked, but the response was wrong; this file replaces it with a real
+# one.
+#
+# No per-crawler rules are set on purpose. In particular there are no AI
+# training or AI input directives here, because none were configured before and
+# that is a decision for the site owner, not a default to inherit. Adding a rule
+# for a named crawler here is how you would change that.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://academy.glorianorvor.com/sitemap.xml

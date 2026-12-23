@@ -1,0 +1,1 @@
+import{s as o}from"./reveal.D-h2Illk.js";document.addEventListener("click",t=>{const e=t.target?.closest('a[href^="#"]');if(!e)return;const r=e.getAttribute("href")?.slice(1),n=r?document.getElementById(r):null;!n||window.matchMedia("(prefers-reduced-motion: reduce)").matches||(t.preventDefault(),o(n))});

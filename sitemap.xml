@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Hand-written because the site is a single page: one canonical URL, so an
+  Astro sitemap integration would add a dependency and a build step to produce
+  this same file. Add a <url> entry here if a second page is ever published.
+
+  There is deliberately no <lastmod>: the only honest value would be the date
+  the content last changed, which nothing in the build records. An invented or
+  build-time date is worse than none, because a date that moves on every deploy
+  teaches crawlers to ignore it.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://academy.glorianorvor.com/</loc>
+  </url>
+</urlset>
